@@ -27,6 +27,7 @@ Treinador diário de comunicação e habilidades sociais, em português, feito p
 ## Como abrir
 
 - **No Claude**: versão completa, com IA, leitura em voz alta e salvamento na conta.
+- **Versão pública**: https://nicksimonjason-sketch.github.io/Rising/ (sem IA; os dados ficam só no navegador de cada pessoa).
 - **No computador**: rode `python3 -m http.server` na pasta e abra `http://localhost:8000`. Lições, quiz, cronômetro, autoavaliação, revisão e diário funcionam. A IA não, e os dados ficam só naquele navegador.
 
 ## Para criar uma versão independente
