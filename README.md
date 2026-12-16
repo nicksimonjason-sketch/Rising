@@ -6,7 +6,9 @@ Treinador diário de comunicação e habilidades sociais, em português, feito p
 
 - **Hoje**: a lição do dia, a sequência da semana e a missão pendente.
 - **Trilhas**: 8 trilhas e 32 lições, da eloquência à prova oral. A IA cria novas lições sob pedido.
-- **Simular**: 10 cenas com interlocutor fictício, três dificuldades e avaliação ao final.
+- **Simular**: 10 cenas com interlocutor fictício, três dificuldades e avaliação ao final. Nas provas orais: sorteio de ponto do seu edital, tempo por resposta e nota de 0 a 10 pelos critérios da Resolução CNJ 75/2009.
+- **Vídeo**: assista ao seu treino com uma lista do que observar. O vídeo não sai do aparelho.
+- **Missão com hora marcada**: planos no formato "quando isto acontecer, eu faço aquilo".
 - **Preparar**: roteiro de bolso para uma conversa real.
 - **Revisão**: cartões que voltam em 1, 3, 7, 14 e 30 dias.
 - **Diário**: notas dos treinos e registro de conversas reais.
