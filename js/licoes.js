@@ -25,7 +25,7 @@ const LICOES = [];
 const L = o => LICOES.push(o);
 
 /* ---------- Eloquência ---------- */
-L({ id: 'el1', t: 'el', nome: 'Apresente-se em 60 segundos', seg: 60,
+L({ id: 'el1', t: 'el', nome: 'Apresente‑se em 60 segundos', seg: 60,
   tec: 'Uma boa apresentação responde a três perguntas, nesta ordem: o que você faz hoje, o que já entregou e o que o traz aqui. Presente, prova, propósito. Quem começa pela infância ou pela lista de cursos perde o ouvinte antes de chegar ao que interessa.',
   fraco: 'Bom, meu nome é Carlos, eu me formei em 2012, aí fiz uma pós, depois trabalhei em alguns lugares, né, e hoje estou no serviço público.',
   forte: 'Sou Carlos, advogado e servidor da área de contratações. No último ano, organizei o fluxo que reduziu nosso retrabalho nos processos. Estou aqui porque quero levar esse método para os projetos da casa.',
